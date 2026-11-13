@@ -179,63 +179,7 @@ function SapB2BSelfServicePortal() {
         </div>
       </section>
 
-      {/* Resources & Insights Slider Section */}
-      <section className="sap-insights-section">
-        <div className="container">
-          <h3 className="sap-insights-title">
-            {insightsData?.title ||
-              "Latest B2B Self-Service Portal Resources & Insights!"}
-          </h3>
-
-          <div className="sap-insights-carousel-viewport">
-            <div
-              ref={trackRef}
-              className="sap-insights-track"
-              style={{
-                transform: `translateX(-${currentIndex * (100 / (window.innerWidth <= 576 ? 1 : window.innerWidth <= 992 ? 2 : 3))}%)`,
-              }}
-            >
-              {slides.map((slide, index) => (
-                <div className="sap-insight-card" key={index}>
-                  <div className="sap-insight-image-box">
-                    <img
-                      src={slide.image}
-                      alt={slide.title}
-                      className="sap-insight-img"
-                    />
-                  </div>
-                  <h3 className="sap-insight-card-title">{slide.title}</h3>
-                  <p className="sap-insight-card-desc">{slide.description}</p>
-                  <Link
-                    to={slide.linkUrl || "#"}
-                    className="orange-button banner-btn"
-                  >
-                    {slide.linkText || "Read More"}
-                  </Link>
-                </div>
-              ))}
-            </div>
-
-            {/* Navigation Arrows (No dots rendered anywhere) */}
-            <div className="sap-insights-arrows">
-              <button
-                className="sap-arrow-btn"
-                onClick={handlePrev}
-                aria-label="Previous Slide"
-              >
-                ❮
-              </button>
-              <button
-                className="sap-arrow-btn"
-                onClick={handleNext}
-                aria-label="Next Slide"
-              >
-                ❯
-              </button>
-            </div>
-          </div>
-        </div>
-      </section>
+      
 
       {/* 5. Global Call To Action Module */}
       <GlobalCTA />
