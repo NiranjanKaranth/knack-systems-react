@@ -718,9 +718,9 @@
 }
 
 /* SAP Testimonial Section Styles */
-/* .sap-testimonial-section {
-   padding: 80px 0;
-} */
+.sap-testimonial-section {
+   padding: 0 0 80px 0;
+}
 
 .sap-testimonial-container {
    display: flex;
@@ -1020,7 +1020,7 @@
    }
 
    .sap-testimonial-content .sap-testimonial-quote {
-      max-width: 900px;
+      max-width: 800px;
    }
 }
 
