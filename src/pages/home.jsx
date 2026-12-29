@@ -2,6 +2,37 @@ import React, { useState, useEffect } from "react";
 import "../home.css";
 
 function Home() {
+  const [apiStatus, setApiStatus] = useState("Connecting to Node.js API...");
+  const [apiError, setApiError] = useState("");
+
+  // useEffect(() => {
+  //   fetch("http://localhost:4000/api/status")
+  //     .then((res) => {
+  //       if (!res.ok) {
+  //         throw new Error(`HTTP error: ${res.status}`);
+  //       }
+  //       return res.json();
+  //     })
+  //     .then((data) => {
+  //       setApiStatus(data.message);
+  //     })
+  //     .catch((err) => {
+  //       setApiError(err.message || "Unable to reach Node.js server");
+  //     });
+  // }, []);
+
+  // const [services, setServices] = useState([]);
+
+  // useEffect(() => {
+  //   fetch("http://localhost:4000/api/services")
+  //     .then((res) => {
+  //       if (!res.ok) throw new Error(`HTTP error: ${res.status}`);
+  //       return res.json();
+  //     })
+  //     .then((data) => setServices(data))
+  //     .catch((err) => console.error("Services fetch failed:", err));
+  // }, []);
+
   const baseSlides = [
     {
       id: 1,
@@ -851,6 +882,26 @@ function Home() {
 
   return (
     <div className="home-container">
+      {/* Node.js API Status Banner */}
+      {/* <div
+        style={{
+          padding: "0.75rem 1.25rem",
+          backgroundColor: apiError ? "#fdecea" : "#eef6ff",
+          color: apiError ? "#b71c1c" : "#0f3d73",
+          borderBottom: "1px solid #d0e2f5",
+          fontSize: "0.95rem",
+        }}
+      >
+        <strong>Node.js Backend:</strong>{" "}
+        {apiError ? `Error — ${apiError}` : apiStatus}
+      </div>
+
+      <ul>
+        {services.map((item) => (
+          <li key={item.id}>{item.name}</li>
+        ))}
+      </ul> */}
+
       {/* Hero Section */}
       <section className="home-hero-carousel">
         <div
@@ -1516,6 +1567,7 @@ function Home() {
           </div>
         </div>
       </section>
+
     </div>
   );
 }
